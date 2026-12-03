@@ -1,7 +1,7 @@
 {
   "version": 1,
   "settings": {
-    "theme": "light",
+    "theme": "dark",
     "count": 4,
     "width": 1320,
     "height": 2868,
@@ -839,6 +839,20 @@
         "đầu tư"
       ],
       "createdAt": "2026-11-26"
+    },
+    {
+      "id": "nmx6uokuoqfk0",
+      "text": "Khi bạn đang trên đỉnh cao và thấy khó gì có thể đánh bại bạn đó là lúc cần xem xét lại cho sự thất bại hoặc đảo chiều",
+      "tags": [],
+      "createdAt": "2026-12-03",
+      "author": "kenny Sưu tầm"
+    },
+    {
+      "id": "nmx6uph950w4n",
+      "text": "Hãy nghĩ theo hướng mới hoặc thay đổi mới khi bạn đã ở trên đỉnh cao 1 ngành nghề hoặc lĩnh vực nào đó",
+      "tags": [],
+      "createdAt": "2026-12-03",
+      "author": "kenny Sưu tầm"
     },
     {
       "id": "nmx5rtx563zp7",
